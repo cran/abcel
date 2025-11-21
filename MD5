@@ -1,0 +1,8 @@
+bed282c3b17b350b404321cf62410868 *DESCRIPTION
+bd8089b03df609041b047ad0b276023f *NAMESPACE
+6de6dd86c9b0a7d57d93d9aa3cd546b8 *R/entEst.r
+294607ae7da8bc27ef57d0af571a5609 *R/entropyWts.r
+fbeced3630d7bbe85e778aa258ca458f *R/genProgGk.r
+eefd27a9e3403cffe56ae1f8c1e0e89d *R/wtSolver.r
+d79d9cdb83c1b90a42d9004cf4c82116 *man/abcel.Rd
+1bd454e4c2a27abcf816f06bcd92ed8c *man/entEst.Rd
